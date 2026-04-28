@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "CH2_1_CPP",
+			"Path": "..\\Source\\CH2_1_CPP.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "CH2_1_CPPEditor",
+			"Path": "..\\Source\\CH2_1_CPPEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/UnrealProject/CH2_1_CPP/Content/Dev/Level.umap",
+				"D:/UnrealProject/CH2_1_CPP/Content/Dev/MyAMyActor.uasset",
+				"D:/UnrealProject/CH2_1_CPP/Content/Dev/BP_AMyActor.uasset"
+			]
+		}
+	]
+}

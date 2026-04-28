@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\CH2_1_CPP.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\CH2_1_CPP.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\CH2_1_CPPEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\CH2_1_CPP">
+      <UniqueIdentifier>{6ADA54B1-9788-3DC2-8EDE-3C5924FDDE00}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\CH2_1_CPP\AMyActor.cpp">
+      <Filter>Source\CH2_1_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH2_1_CPP\AMyActor.h">
+      <Filter>Source\CH2_1_CPP</Filter>
+    </ClCompile>
+    <None Include="..\..\Source\CH2_1_CPP\CH2_1_CPP.Build.cs">
+      <Filter>Source\CH2_1_CPP</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\CH2_1_CPP\CH2_1_CPP.cpp">
+      <Filter>Source\CH2_1_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH2_1_CPP\CH2_1_CPP.h">
+      <Filter>Source\CH2_1_CPP</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\UnrealProject\\CH2_1_CPP\\Source\\CH2_1_CPP\\CH2_1_CPP.Build.cs",
+		"D:\\UnrealProject\\CH2_1_CPP\\Source\\CH2_1_CPP.Target.cs",
+		"D:\\UnrealProject\\CH2_1_CPP\\Source\\CH2_1_CPPEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}
